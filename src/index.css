@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+@custom-variant bp768 (@media (min-width: 768px) and (max-width: 833.98px));
+@custom-variant bp834 (@media (min-width: 834px) and (max-width: 959.98px));
+@custom-variant bp960 (@media (min-width: 960px) and (max-width: 1279.98px));
+@custom-variant bp1280 (@media (min-width: 1280px) and (max-width: 1514.98px));
+@custom-variant bp1515 (@media (min-width: 1515px) and (max-width: 1919.98px));
+@custom-variant bp1920 (@media (min-width: 1920px));
+@custom-variant mobile (@media (max-width: 767.98px));
+
+@font-face {
+  font-family: "Gelgira Regular";
+  src: url("https://framerusercontent.com/assets/LV5KzB5re2SCkD3DfYWGNQACmk.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Omeliana Regular";
+  src: url("https://framerusercontent.com/assets/Sx8IEtFFqXKDCgz3BweIMSxnxQ.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Minion Pro Bold";
+  src: url("https://framerusercontent.com/assets/YFfBiMbcrI14PLbUXzIfXwjOQg.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Minion Pro Medium";
+  src: url("https://framerusercontent.com/assets/vCMB2rwiuP2nO39ukfVdvW3KtJo.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Minion Pro Regular";
+  src: url("https://framerusercontent.com/assets/NvRoMAfVsaX6MJrgpu6H6gAEvWU.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Minion Pro Semibold";
+  src: url("https://framerusercontent.com/assets/LJHqdl0pCaZin50wFj6UAvxtu8.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 600;
+}
+
+@theme {
+  --font-gelgira: "Gelgira Regular", Georgia, serif;
+  --font-omeliana: "Omeliana Regular", Georgia, serif;
+  --font-minion-regular: "Minion Pro Regular", Georgia, serif;
+  --font-minion-medium: "Minion Pro Medium", Georgia, serif;
+  --font-minion-semibold: "Minion Pro Semibold", Georgia, serif;
+  --font-minion-bold: "Minion Pro Bold", Georgia, serif;
+  --font-devanagari: "Noto Serif Devanagari", serif;
+  --font-tiro: "Tiro Devanagari Marathi", serif;
+  --font-carattere: "Carattere", cursive;
+  --font-inter: "Inter", system-ui, sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff0e1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  font-size: 100%;
+}
+
+@media (min-width: 768px) {
+  html {
+    overflow-y: scroll;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 833.98px) {
+  html {
+    font-size: 178.6046511627907%;
+  }
+}
+@media (min-width: 834px) and (max-width: 959.98px) {
+  html {
+    font-size: 193.95348837209303%;
+  }
+}
+@media (min-width: 960px) and (max-width: 1279.98px) {
+  html {
+    font-size: 223.25581395348837%;
+  }
+}
+@media (min-width: 1280px) and (max-width: 1514.98px) {
+  html {
+    font-size: 297.6744186046512%;
+  }
+}
+@media (min-width: 1515px) and (max-width: 1919.98px) {
+  html {
+    font-size: 352.3255813953488%;
+  }
+}
+@media (min-width: 1920px) {
+  html {
+    font-size: 446.51162790697674%;
+  }
+}
+
+@keyframes mb-bar {
+  0%,
+  100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes photo-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes bell-sway {
+  0%,
+  100% {
+    transform: rotate(-2.2deg);
+  }
+  50% {
+    transform: rotate(2.2deg);
+  }
+}
+
+.animate-photo-marquee {
+  animation: photo-marquee 26s linear infinite;
+}
+
+.animate-photo-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-bell-sway {
+  animation: bell-sway 4.4s ease-in-out infinite;
+}
+
+.animate-mb-bar {
+  animation: mb-bar 0.8s ease-in-out infinite;
+}
+
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.ot-features {
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+}
